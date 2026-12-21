@@ -1,5 +1,5 @@
 // Service worker Budget familial : réseau d'abord, cache en secours hors-ligne.
-const CACHE = "budget-familial-2026-12-21.1";
+const CACHE = "budget-familial-2026-12-21.2";
 self.addEventListener("install", e => { self.skipWaiting(); });
 self.addEventListener("activate", e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
