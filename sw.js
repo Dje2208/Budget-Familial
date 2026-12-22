@@ -1,6 +1,6 @@
 // Service worker Budget familial : réseau d'abord, cache en secours hors-ligne.
 // Mise à jour proposée par bandeau ; activation uniquement au clic « Mettre à jour ».
-const CACHE = "budget-familial-2026-12-22.2";
+const CACHE = "budget-familial-2026-12-22.3";
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.allSettled(
     ["./", "index.html", "manifest.webmanifest", "icon.svg", "icon-180.png"].map(u => c.add(new Request(u, {cache: "reload"})))
